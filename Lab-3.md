@@ -20,7 +20,7 @@ c.	A home page(GitHub User Finder Page)
 Install JSONView extension and have a look at https://api.github.com/. Observe the key value pairs in in it to figure  out which one of those key value pairs might be useful to get the information about user and start working on it by observing its JSON.
  
 The site can be found here: [https://github.com/slcc2c/5590_Cloud/tree/master/Lab%203/Source](Lab 3)
-
+![](http://i.imgur.com/dH8BddZ.png)
 ![](https://github.com/slcc2c/5590_Cloud/blob/master/Lab%203/Documentation/Screen%20Shot%202017-06-29%20at%2010.31.33%20PM.png)
 ![](https://github.com/slcc2c/5590_Cloud/blob/master/Lab%203/Documentation/Screen%20Shot%202017-06-29%20at%2010.31.46%20PM.png)
 ![](https://github.com/slcc2c/5590_Cloud/blob/master/Lab%203/Documentation/Screen%20Shot%202017-06-29%20at%2011.05.27%20PM.png)
