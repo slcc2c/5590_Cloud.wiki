@@ -6,3 +6,5 @@ Code is [here](https://github.com/slcc2c/5590_Cloud/tree/master/LAB_7)
 Screenshots:
 ![](https://github.com/slcc2c/5590_Cloud/blob/master/LAB_7/Screenshots/Screen%20Shot%202017-08-31%20at%2012.53.26%20AM.png)
 ![](https://github.com/slcc2c/5590_Cloud/blob/master/LAB_7/Screenshots/Screen%20Shot%202017-08-31%20at%2012.54.07%20AM.png)
+
+THere was an additional assignment to great a bubble chart using twitter data. I had some trouble reading the data to get screenshots but I have source code [here](https://github.com/slcc2c/5590_Cloud/tree/master/LAB_7/Source_Twitter) that is otherwise working. 
